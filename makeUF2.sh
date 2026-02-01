@@ -1,0 +1,1 @@
+python ./z64_to_uf2.py ./musi_awen.z64
